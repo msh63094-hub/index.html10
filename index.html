@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> الة حاسبة</title>
+    <style>
+        #a{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(42, 42, 59);
+    width: fit-content;
+    padding: 20px;
+    align-items: center;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+.calculator_row{
+    margin: 5px auto;
+}
+.calculator_row button{
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    margin: 5px;
+}
+.calculator_row button:hover{
+    background-color: darkgrey;
+}
+#b{
+    background-color: rgb(248, 247, 247);
+    height: 50px;
+    width:100% ;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    padding: 5px;
+    align-items: center;
+    display: flex;
+    font-size: 36px;
+}
+body{
+    background-color: rgb(10, 10, 10);
+}
+ h1{
+    background-color: rgb(2, 15, 26);
+    text-align: center;  
+}
+h1{
+    color: white;
+    padding: 10px;
+}
+
+    </style>
+</head>
+<body>
+    <h1> ألة حاسبة</h1>
+    <div id="a">
+        <div id="b"></div>
+        <div class="calculator_row">
+            <button>C</button>
+             <button>(</button>
+              <button>)</button>
+               <button>/</button>
+        </div>
+        <div class="calculator_row">
+             <button>7</button>
+              <button>8</button>
+               <button>9</button>
+                <button>*</button>
+        </div>
+        <div class="calculator_row">
+             <button>4</button>
+              <button>5</button>
+               <button>6</button>
+                <button>-</button>
+        </div>
+        <div class="calculator_row">
+             <button>1</button>
+              <button>2</button>
+               <button>3</button>
+                <button>+</button>
+        </div>
+        <div class="calculator_row">
+             <button>DEL</button>
+              <button>0</button>
+               <button>.</button>
+                <button>=</button>
+                 
+        </div>
+
+    </div>
+ <script src="js.js"></script>
+
+    
+</body>
+</html>
